@@ -22,4 +22,4 @@ Algorithm Engineer at GRGBanking, Guangzhou. I work on LLM systems in production
 
 🔜 To be continued: a multimodal project in progress, targeting ICML submission
 
-📫 Interested in my work? Feel free to reach out: zhoukhua@gmail.com · [ORCID](https://orcid.org/0009-0009-3048-4345)
+📫 I'm looking for a PhD supervisor for Fall 2028 / Spring 2028 — if you're interested in supervising me, feel free to reach out: zhoukhua@gmail.com · [ORCID](https://orcid.org/0009-0009-3048-4345)
